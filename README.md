@@ -68,5 +68,3 @@ Proyek ini menggunakan [`very_good_analysis`](https://pub.dev/packages/very_good
 flutter analyze
 ```
 
----
-Dibuat dengan ❤️ dan kode yang rapi.
